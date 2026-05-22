@@ -1,0 +1,6 @@
+{
+  "name": "Mero Dairy",
+  "description": "Nepali Dairy Dudh Hisab App inspired by Cocobit. Supports farmer records, daily morning/evening milk collection, fat & SNF rate calculations, Nepali date system, and fingerprint login.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
